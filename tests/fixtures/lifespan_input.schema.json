@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NeoMind lifespan model input record",
+  "description": "Schema example only. Replace properties with the exact training feature schema; do not include personal records in the repository.",
+  "type": "object",
+  "additionalProperties": true,
+  "minProperties": 1
+}
